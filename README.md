@@ -1,4 +1,6 @@
 # Water Potability Prediction
+Dataset : https://www.kaggle.com/datasets/adityakadiwal/water-potability?resource=download
+
 ## Goal
 Predict whether a water sample is safe to drink (potable) from nine
 measurements: pH, hardness, solids, chloramines, sulfate, conductivity,
